@@ -270,24 +270,7 @@ Focus marketing efforts on:
 * Young Adults
 * Repeat Buyers
 * Express Shipping Customers
-
----
-
-# 📁 Project Structure
-
-```text
-customer_behavior_analysis/
-│
-├── Dataset/
-├── Jupyter_Notebook/
-├── SQL_Queries/
-├── PostgreSQL/
-├── PowerBI_Dashboard/
-├── Dashboard_Screenshots/
-├── Presentation/
-└── README.md
-```
-
+  
 ---
 
 ## 👨‍💻 Author
